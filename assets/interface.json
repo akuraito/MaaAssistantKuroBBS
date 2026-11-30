@@ -208,7 +208,7 @@
             "inputs": [
                 {
                     "name": "预热关名称",
-                    "default": "宇宙奇趣",
+                    "default": "时轨迹记",
                     "pipeline_type": "string"
                 }
             ],
